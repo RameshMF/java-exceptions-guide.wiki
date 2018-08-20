@@ -2,7 +2,7 @@ The _Throwable_ class is the superclass of all _errors_ and _exceptions_ in the 
 
 Instances of two subclasses, _Error_ and _Exception_, are conventionally used to indicate that exceptional situations have occurred. Typically, these instances are freshly created in the context of the exceptional situation so as to include relevant information (such as stack trace data).
 
-## Class Declaration
+## _Throwable_ class Declaration
 Following is the declaration for java.lang.Throwable class −
 ```java
 public class Throwable
