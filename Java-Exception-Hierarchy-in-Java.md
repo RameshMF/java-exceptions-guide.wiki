@@ -45,6 +45,12 @@ class Main {
     }
 }
 ```
+## Error
+The second kind of exception is the error. These are exceptional conditions that are external to the application, and that the application usually cannot anticipate or recover from. 
+
+When a dynamic linking failure or other hard failure in the Java virtual machine occurs, the virtual machine throws an _Error_. Simple programs typically do not catch or throw Errors.
+
+
 ## Un-Checked Exception or Runtime Exception
 
 The third kind of exception is the runtime exception. These are exceptional conditions that are internal to the application, and that the application usually cannot anticipate or recover from. These usually indicate programming bugs, such as logic errors or improper use of an API.
@@ -71,10 +77,7 @@ Output:
 java.lang.ArithmeticException: / by zero
 	at com.javaguides.exceptions.exceptiondemo.Arithmetic.main(Arithmetic.java:11)
 ```
-## Error
-The second kind of exception is the error. These are exceptional conditions that are external to the application, and that the application usually cannot anticipate or recover from. 
 
-For example, suppose that an application successfully opens a file for input, but is unable to read the file because of a hardware or system malfunction. The unsuccessful read will throw _java.io.IOError_. The hardware failure, JVM crash or out of memory error best are examples.
 
 
 
