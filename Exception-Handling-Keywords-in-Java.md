@@ -300,7 +300,7 @@ public class FileInputStreamExample {
 }
 ```
 Example 2:  When we use JDBC connection to communcate with database . The resource that we have used are ResultSet, Statement, and Connection (in that order) should be closed in a finally block when you are done with them, something like that:
-```
+```java
 Connection conn = null;
 PreparedStatement ps = null;
 ResultSet rs = null;
