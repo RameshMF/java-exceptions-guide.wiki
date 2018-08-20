@@ -121,6 +121,7 @@ If you have to perform different tasks at the occurrence of different Exceptions
 
 Let's see a simple example of java multi-catch block.
 ### Multi catch Block
+```java
 public class TestMultipleCatchBlock {
 	public static void main(String args[]) {
 		try {
@@ -218,17 +219,43 @@ return_type method_name() throws exception_class_name{
 }  
 ```
 
-We declare only checked exception using _throws_ keyword. Let's see an example to demonstrate the usage of _throws_ keyword.
+We declare only checked exception using a _throws_ keyword. Let's see an example to demonstrate the usage of a _throws_ keyword.
 
+Basically, whenever exception arises there two cases, either you should handle the exception using try/catch or you declare the exception i.e. specifying throws with the method.
+
+### throws Keyword Example
+Note that _exceptionWithoutHandler(), exceptionWithoutHandler1() and exceptionWithoutHandler2()_ methods uses throws keyword to declare exception.
 ```java
-class ResourceManager {
-	public Resource getResource(int id) throws ResourceNotFoundException {
-		if (id == 10) {
-			new Resource(id);
-		} else {
-			throw new ResourceNotFoundException("Resource not found with id ::" + id);
+public class ExceptionHandlingWorks {
+
+	public static void main(String[] args) {
+		exceptionHandler();
+	}
+
+	private static void exceptionWithoutHandler() throws IOException {
+		try (BufferedReader reader = new BufferedReader(new FileReader(new File("/invalid/file/location")))) {
+			int c;
+			// Read and display the file.
+			while ((c = reader.read()) != -1) {
+				System.out.println((char) c);
+			}
 		}
-		return null;
+	}
+
+	private static void exceptionWithoutHandler1() throws IOException {
+		exceptionWithoutHandler();
+	}
+
+	private static void exceptionWithoutHandler2() throws IOException {
+		exceptionWithoutHandler1();
+	}
+
+	private static void exceptionHandler() {
+		try {
+			exceptionWithoutHandler2();
+		} catch (IOException e) {
+			System.out.println("IOException caught!");
+		}
 	}
 }
 ```
