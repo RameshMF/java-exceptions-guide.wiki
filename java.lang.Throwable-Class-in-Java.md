@@ -30,3 +30,25 @@ public class Throwable
 * _void	printStackTrace(PrintWriter s)_ - Prints this throwable and its backtrace to the specified print writer.
 * _void	setStackTrace(StackTraceElement[] stackTrace)_ - Sets the stack trace elements that will be returned by getStackTrace() and printed by printStackTrace() and related methods.
 * _String	toString()_ - Returns a short description of this throwable.
+
+## _Throwable_ class Example
+
+```java
+public class ThrowableExample {
+	public static void main(String[] args) {
+		try{
+			throwException(null);	
+		}catch (Throwable e) {
+			System.out.println(e.getMessage());
+			System.out.println(e.getLocalizedMessage());
+			System.out.println(e.getClass());
+		}
+	}
+	
+	private static void throwException(String str) throws Throwable{
+		if(str == null){
+			throw new Throwable("String is null.");
+		}
+	}
+}
+```
