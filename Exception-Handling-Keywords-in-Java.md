@@ -115,12 +115,12 @@ public class ArrayIndexOutOfBounds {
 
 }
 ```
-```java
+
 
 If you have to perform different tasks at the occurrence of different Exceptions, use java multi catch block.
 
 Let's see a simple example of java multi-catch block.
-### Multi catch Block
+### Multi-catch Block
 ```java
 public class TestMultipleCatchBlock {
 	public static void main(String args[]) {
