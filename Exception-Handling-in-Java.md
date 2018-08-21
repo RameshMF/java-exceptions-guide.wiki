@@ -1,23 +1,36 @@
-## What Is an Exception?
+In this guide, we will learn what is exception handling in Java in detail with examples.
+## What will we learn?
+1. What Is an Exception?
+1. How Exception Handling Works in Java
+1. Three Kinds of Exceptions
+1. Exception Handling Keywords in Java
+1. Java Exception Hierarchy in Java
+1. The try with resources Statement
+1. How to Create Custom Exceptions
+1. Java Chained Exceptions
+1. Advantages of Java Exceptions
+1. Java Exception Handling Best Practices
+
+## 1. What Is an Exception?
 
 Definition: An exception is an event, which occurs during the execution of a program, that disrupts the normal flow of the program's instructions.
 
 The term exception is shorthand for the phrase "exceptional event."
 
-## How Exception Handling Works in Java
-This topic is covered on a separate post on How Exception Handling Works in Java
+## 2. How Exception Handling Works in Java
 
+This topic is covered in a separate post on How Exception Handling Works in Java
 
-## Three Kinds of Exceptions
+## 3. Three Kinds of Exceptions
 Let's look at the three basic categories of exceptions with examples.
 
 1. Checked Exception or Compile Time Exception
 1. Error
 1. Un-Checked Exception or Runtime Exception
 
-This topic is covered in a separate post on The Three Kinds of Exceptions in Java
+Read more detail on The Three Kinds of Exceptions in Java
 
-## Exception Handling Keywords in Java
+## 4. Exception Handling Keywords in Java
 
 Java exception handling is managed via five keywords: try, catch, throw, throws, and finally.
 
@@ -43,7 +56,7 @@ Here, _ExceptionType_ is the type of exception that has occurred. The remainder 
 
 All exception handling keywords are nicely explained on Exception Handling Keywords in Java article.
 
-## Java Exception Hierarchy in Java
+## 5. Java Exception Hierarchy in Java
 The objects that inherit from the _Throwable_ class include direct descendants (objects that inherit directly from the Throwable class) and indirect descendants (objects that inherit from children or grandchildren of the Throwable class).  All exception types are subclasses of the built-in class Throwable. Thus, Throwable is at the top of the exception class hierarchy. Throwable are two subclasses that partition exceptions into two distinct branches that is:
  
 1. Error Class 
@@ -51,7 +64,7 @@ The objects that inherit from the _Throwable_ class include direct descendants (
 
 Read more about Exceptions Hierarchy on Exceptions Hierarchy in Java
 
-## The try with resources Statement
+## 6. The try with resources Statement
 The try-with-resources statement is a try statement that declares one or more resources.
 
 Let's learn below topics about try-with-resources on [The try-with-resources Statement with Examples](http://www.javaguides.net/2018/08/the-try-with-resources-statement-with-examples.html) 
@@ -63,7 +76,7 @@ Let's learn below topics about try-with-resources on [The try-with-resources Sta
 * Custom Resource object close examples
 * try-with-resources Statement with File IO Examples
 
-## How to Create Custom Exceptions
+## 7. How to Create Custom Exceptions
 
 Although Java’s built-in exceptions handle most common errors, you will probably want to create your own exception types to handle situations specific to your applications. This is quite easy to do: just define a subclass of Exception (which is, of course, a subclass of Throwable).
 
@@ -74,14 +87,19 @@ Let's learn below topics about creating our own exception on Guide to Create Cus
 * How to create an unchecked custom exception with examples?
 * More examples
 
-## Advantages of Java Exceptions
+## 8. Java Chained Exceptions
+The chained exception feature allows you to associate another exception with an exception. This second exception describes the cause of the first exception.
+
+Read more in detail with examples on Java Chained Exceptions
+
+## 9. Advantages of Java Exceptions
 * Advantage 1: Separating Error-Handling Code from "Regular" Code
 * Advantage 2: Propagating Errors Up the Call Stack
 * Advantage 3: Grouping and Differentiating Error Types
 
 Let's understand each advantage of Exceptions on a separate article on Advantages of Java Exceptions
 
-## Java Exception Handling Best Practices
+## 10. Java Exception Handling Best Practices
 1. Clean up Resources in a Finally Block or Use a Try-With-Resource Statement
 2. Throw Specific Exception
 3. Do not catch the Exception class rather catch specific subclasses
