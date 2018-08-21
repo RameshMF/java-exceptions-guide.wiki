@@ -1,4 +1,6 @@
-The objects that inherit from the Throwable class include direct descendants (objects that inherit directly from the Throwable class) and indirect descendants (objects that inherit from children or grandchildren of the Throwable class).  Throwable has two direct descendants: 
+The objects that inherit from the Throwable class include direct descendants (objects that inherit directly from the Throwable class) and indirect descendants (objects that inherit from children or grandchildren of the Throwable class).
+
+Throwable has two direct descendants: 
 1. Error Class 
 1. Exception Class
 
@@ -6,16 +8,14 @@ The figure below illustrates the class hierarchy of the Throwable class and its 
 
 Diagram here
 
-1. Error Class 
-
-## Error Class
+## 1. Error Class
 When a dynamic linking failure or other hard failures in the Java virtual machine occurs, the virtual machine throws an Error. Simple programs typically do not catch or throw Errors.
 
 The figure below illustrates the class hierarchy of Error Class.
 
 Diagram here
 
-## Exception Class
+## 2. Exception Class
 Most programs _throw_ and _catch_ objects that derive from the _Exception_ class. An Exception indicates that a problem occurred, but it is not a serious system problem. Most programs you write will _throw_ and _catch_ Exceptions as opposed to Errors.
 
 The Java platform defines the many descendants of the Exception class. These descendants indicate various types of exceptions that can occur. 
