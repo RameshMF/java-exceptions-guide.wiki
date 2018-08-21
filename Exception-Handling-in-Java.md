@@ -50,6 +50,13 @@ Let's learn below topics about creating our own exception on Guide to Create Cus
 * How to create an unchecked custom exception with examples?
 * More examples
 
+## Advantages of Java Exceptions
+* Advantage 1: Separating Error-Handling Code from "Regular" Code
+* Advantage 2: Propagating Errors Up the Call Stack
+* Advantage 3: Grouping and Differentiating Error Types
+
+Let's understand each advantage of Exceptions on a separate article on Advantages of Java Exceptions
+
 ## Java Exception Handling Best Practices
 1. Clean up Resources in a Finally Block or Use a Try-With-Resource Statement
 2. Throw Specific Exception
