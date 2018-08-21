@@ -33,7 +33,7 @@ You can use either finally block or Java 7’s [Try-With-Resource Statement](htt
 Let's write some simple examples to demonstrate this:
 
 ### Use finally block
-
+```java
 public void closeResourceInFinally() {
  FileInputStream inputStream = null;
  try {
@@ -54,7 +54,7 @@ public void closeResourceInFinally() {
   }
  }
 }
-
+```
 ### Java 7’s Try-With-Resource Statement
 
 Read our separate article learn how to autoclose the resources on [Try-With-Resource Statement](http://www.javaguides.net/2018/08/the-try-with-resources-statement-with-examples.html)
