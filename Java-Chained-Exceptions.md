@@ -1,3 +1,4 @@
+## Java Chained Exceptions Overview
 The chained exception feature allows you to associate another exception with an exception. This second exception describes the cause of the first exception. 
 
 For example, imagine a situation in which a method throws an ArithmeticException because of an attempt to divide by zero. However, the actual cause of the problem was that an I/O error occurred, which caused the divisor to be set improperly. Although the method must certainly throw an ArithmeticException, since that is the error that occurred, you might also want to let the calling code know that the underlying cause was an I/O error. Chained exceptions let you handle this, and any other situation in which layers of exceptions exist.  This concept was introduced in JDK 1.4.
