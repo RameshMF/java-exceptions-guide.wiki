@@ -1,4 +1,9 @@
-As stated earlier, when an exception is raised an exception object is getting created. Java Exceptions are hierarchical and inheritance is used to categorize different types of exceptions. Throwable is the parent class of Java Exceptions Hierarchy and it has two child objects – _Error_ and _Exception_. Exceptions are further divided into _checked exceptions_ (compile-time exception)and u_nchecked exceptions_ (runtime exception).
+In this article, we will look at the three basic categories of exceptions with examples.
+
+## The Three Kinds of Exceptions
+1. Checked Exception or Compile Time Exception
+1. Error
+1. Un-Checked Exception or Runtime Exception
 
 ## Checked Exception or Compile Time Exception
 The first kind of exception is the _checked exception_. These are exceptional conditions that a well-written application should anticipate and recover from.
@@ -50,6 +55,13 @@ The second kind of exception is the error. These are exceptional conditions that
 
 When a dynamic linking failure or other hard failure in the Java virtual machine occurs, the virtual machine throws an _Error_. Simple programs typically do not catch or throw Errors.
 
+Java library provides different built-in Error classes to handle or report error conditions.
+```java
+VirtualMachineError
+UnknownError
+OutOfMemoryError
+StackOverflowError
+```
 
 ## Un-Checked Exception or Runtime Exception
 
