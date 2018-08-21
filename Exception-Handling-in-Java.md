@@ -17,14 +17,35 @@ Let's look at the three basic categories of exceptions with examples.
 
 This topic is covered in a separate post on The Three Kinds of Exceptions in Java
 
-## Catching and Handling Exceptions or Exception Handling Keywords in Java
+## Exception Handling Keywords in Java
 
-This section describes how to use the three exception handler components — the _try_, _catch_, and _finally_ blocks — to write an exception handler. Then, the _try-with-resources_ statement, introduced in Java SE 7, is explained. The try-with-resources statement is particularly suited to situations that use Closeable resources, such as streams.
+Java exception handling is managed via five keywords: try, catch, throw, throws, and finally.
 
-This topic is covered in a separate post on Exception Handling Keywords in Java
+Briefly, here is how they work. Program statements that you want to monitor for exceptions are contained within a try block. If an exception occurs within the try block, it is thrown. Your code can catch this exception (using catch) and handle it in some rational manner. System-generated exceptions are automatically thrown by the Java runtime system. To manually throw an exception, use the keyword throw. Any exception that is thrown out of a method must be specified as such by a throws clause. Any code that absolutely must be executed after a try block completes is put in a finally block.
+
+This is the general form of an exception-handling block:
+```java
+try {
+// block of code to monitor for errors
+}
+catch (ExceptionType1 exOb) {
+// exception handler for ExceptionType1
+}
+catch (ExceptionType2 exOb) {
+// exception handler for ExceptionType2
+}
+// ...
+finally {
+// block of code to be executed after try block ends
+}
+```
+Here, _ExceptionType_ is the type of exception that has occurred. The remainder of this chapter describes how to apply this framework.
+
+All exception handling keywords are nicely explained on Exception Handling Keywords in Java article.
 
 ## Java Exception Hierarchy in Java
-The objects that inherit from the _Throwable_ class include direct descendants (objects that inherit directly from the Throwable class) and indirect descendants (objects that inherit from children or grandchildren of the Throwable class).  Throwable has two direct descendants: 
+The objects that inherit from the _Throwable_ class include direct descendants (objects that inherit directly from the Throwable class) and indirect descendants (objects that inherit from children or grandchildren of the Throwable class).  All exception types are subclasses of the built-in class Throwable. Thus, Throwable is at the top of the exception class hierarchy. Throwable are two subclasses that partition exceptions into two distinct branches that is:
+ 
 1. Error Class 
 1. Exception Class
 
