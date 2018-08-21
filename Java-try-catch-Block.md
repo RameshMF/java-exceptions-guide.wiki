@@ -64,7 +64,7 @@ catch(Exception_type  e)
 }
 ```
 
-### catch Block Examples
+### try/catch Block Examples
 Let's demonstrate the usage of catch block using ArithmeticException type.
 
 Example 1: ArithmeticException exception Example
