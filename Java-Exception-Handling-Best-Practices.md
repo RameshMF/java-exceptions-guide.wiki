@@ -179,7 +179,7 @@ public void doNotCatchThrowable() {
     }
 }
 ```
-5. Always correctly wrap the exceptions in custom exceptions so that stack trace is not lost
+## 5. Always correctly wrap the exceptions in custom exceptions so that stack trace is not lost
 ```java
 catch (NoSuchMethodException e) { // in correct way
    throw new MyServiceException("Some information: " + e.getMessage()); 
