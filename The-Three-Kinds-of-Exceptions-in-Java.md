@@ -7,8 +7,9 @@ In this article, we will look at the three basic categories of exceptions with e
 
 ## Checked Exception or Compile Time Exception
 The first kind of exception is the _checked exception_. These are exceptional conditions that a well-written application should anticipate and recover from.
+_checked exceptions_ qre checked at compile time. If some code within a method throws a checked exception, then the method must either handle the exception or it must specify the exception using _throws_ keyword.
 
-For example, suppose an application prompts a user for an input file name, then opens the file by passing the name to the constructor for _java.io.FileReader_. Normally, the user provides the name of an existing, readable file, so the construction of the _FileReader_ object succeeds, and the execution of the application proceeds normally. But sometimes the user supplies the name of a nonexistent file, and the constructor throws _java.io.FileNotFoundException_. A well-written program will catch this exception and notify the user of the mistake, possibly prompting for a corrected file name. 
+For example, consider the following Java program that opens the file at location “C:\test\a.txt” and prints the first three lines of it. The program doesn’t compile, because the function _main()_ uses _FileReader()_ and _FileReader()_ throws a checked exception _FileNotFoundException_. It also uses _readLine()_ and _close()_ methods, and these methods also throw checked exception _IOException_
 
 ```java
 import java.io.*;
@@ -33,7 +34,7 @@ unreported exception java.io.FileNotFoundException; must be caught or declared t
 thrown
 	at Main.main(Main.java:5)
 ```
-To fix the above program, we either need to specify list of exceptions using throws, or we need to use try-catch block. We have used throws in the below program. Since _FileNotFoundException_ is a subclass of _IOException_, we can just specify _IOException_ in the throws list and make the above program compiler-error-free.
+To fix the above program, we either needa  to specify list of exceptions using throws, or we need to use try-catch block. We have used throws in the below program. Since _FileNotFoundException_ is a subclass of _IOException_, we can just specify _IOException_ in the throws list and make the above program compiler-error-free.
 ```java
 import java.io.*;
  
@@ -67,8 +68,6 @@ StackOverflowError
 
 The third kind of exception is the runtime exception. These are exceptional conditions that are internal to the application, and that the application usually cannot anticipate or recover from. These usually indicate programming bugs, such as logic errors or improper use of an API.
 
-For example, consider the application described previously that passes a file name to the constructor for _FileReader_. If a logic error causes a null to be passed to the constructor, the constructor will throw _NullPointerException_. The application can catch this exception, but it probably makes more sense to eliminate the bug that caused the exception to occur. Runtime exceptions are those indicated by _RuntimeException_ and its subclasses.
-
 Consider the following Java program. It compiles fine, but it throws _ArithmeticException_ when run. The compiler allows it to compile, because _ArithmeticException_ is an unchecked exception.
 
 ```java
@@ -89,6 +88,48 @@ Output:
 java.lang.ArithmeticException: / by zero
 	at com.javaguides.exceptions.exceptiondemo.Arithmetic.main(Arithmetic.java:11)
 ```
+
+Let's consider NullPointerException is another best example for runtime exception. In below example, _Person_ class object is not created using the _new_ keyword but it is just declared with a null value.
+Now we are trying to access _personName_ field value on null reference so JVM will throw _NullPointerException_ exception here. 
+
+```java
+public class NullPointerExceptionExample {
+
+    public static void main(String[] args) {
+
+        Person personObj = null;
+
+        try {
+            String name = personObj.personName; // Accessing the field of a null object
+            personObj.personName = "Jon Doe"; // Modifying the field of a null object
+        } catch (NullPointerException e) {
+            System.err.println("NullPointerException caught!");
+        }
+
+    }
+}
+
+class Person {
+
+    public String personName;
+
+    public String getPersonName() {
+        return personName;
+    }
+
+    public void setPersonName(String personName) {
+        this.personName = personName;
+    }
+
+}
+```
+Output:
+```
+NullPointerException caught!
+```
+
+
+
 
 
 
