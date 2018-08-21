@@ -1,4 +1,4 @@
-There are five keywords used in Java for exception handling.
+Java exception handling is managed via five keywords, in this article, we will usage of all these five keywords with examples.
 1. try
 1. catch
 1. throw
