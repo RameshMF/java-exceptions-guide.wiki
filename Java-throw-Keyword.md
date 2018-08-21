@@ -1,4 +1,4 @@
-throw Keyword Overview
+## throw Keyword Overview
 In previous articles, we have only been catching exceptions that are thrown by the Java run-time system. However, it is possible for your program to throw an exception explicitly, using the _throw_ statement. 
 The general form of throw:
 ```java
